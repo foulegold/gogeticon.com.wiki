@@ -1,5 +1,3 @@
-# **Safari Icon: Comprehensive Guide for Designers and Web Developers**
-
 ## **Introduction to Safari Icons**
 
 ### **Importance of Icons in Design**
